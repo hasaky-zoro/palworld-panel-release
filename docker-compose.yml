@@ -1,0 +1,14 @@
+services:
+  palworld-panel:
+    container_name: palworld-panel
+    restart: unless-stopped
+    network_mode: bridge
+    ports:
+      - "8000:8000/tcp" # Web 管理面板
+      - "8211:8211/udp" # Palworld 游戏端口（玩家连接，必须映射 UDP）
+      - "8212:8212/tcp" # Palworld 官方 REST API（可选，便于外部调试）
+    volumes:
+      - ./palworld-panel:/app/palworld-admin-panel
+    environment:
+      - TZ=Asia/Shanghai
+    image: hasakyzoro/palworld-panel:latest

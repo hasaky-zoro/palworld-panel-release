@@ -35,7 +35,10 @@ Windows 分发包中包含更详细的 `使用说明.txt`。
 
 ## Docker 使用方法
 
-暂未打包docker镜像，等待
+   ```text
+   curl -fsSL https://github.com/hasaky-zoro/palworld-panel-release/docker-compose.yml -o docker-compose.yml
+   docker compose up -d
+   ```
 
 
 
